@@ -4,11 +4,7 @@
   min-height: calc(100svh - var(--navbar-height));
   padding: 3rem 1.25rem;
   /* Soft BG2 glow, still palette-only; delete this line for a flat BG1 */
-  background: radial-gradient(
-    60% 55% at 85% 15%,
-    rgb(26 9 54 / 0.9),
-    transparent
-  );
+  background: var(--color-bg-1);
 }
 
 .inner {
@@ -27,7 +23,7 @@
 
 .title {
   margin: 1.25rem 0 0;
-  color: var(--color-accent-gold);
+  color: var(--text-clear-txt);
   font-family: var(--font-heading);
   font-size: clamp(1.15rem, 3vw, 2rem);
   font-weight: 700;

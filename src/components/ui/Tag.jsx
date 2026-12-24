@@ -12,7 +12,7 @@ export default function Tag({
       className={`${styles.tag} ${active ? styles.active : ""} ${className}`}
       {...props}
     >
-      {children}
+      #{children}
     </Component>
   );
 }

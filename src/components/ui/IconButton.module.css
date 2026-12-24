@@ -7,18 +7,18 @@
   border: 1px solid rgb(255 249 225 / 0.3);
   border-radius: 50%;
   background: rgb(15 8 31 / 0.6);
-  color: var(--color-cream);
+  color: var(--text-clear);
   cursor: pointer;
   transition: border-color 0.2s, color 0.2s, transform 0.2s;
 }
 
 .iconButton:hover {
-  border-color: var(--color-accent-gold);
-  color: var(--color-accent-gold);
+  border-color: var(--color-accent-2);
+  color: var(--color-accent-2);
   transform: scale(1.06);
 }
 
 .iconButton:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: 3px;
 }

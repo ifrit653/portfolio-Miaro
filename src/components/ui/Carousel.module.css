@@ -80,9 +80,9 @@
 }
 .dot[aria-current="true"] {
   width: 1.75rem;
-  background: var(--color-accent-gold);
+  background: var(--color-accent-2);
 }
 .dot:focus-visible {
-  outline: 2px solid var(--color-cream);
+  outline: 2px solid var(--text-clear);
   outline-offset: 3px;
 }

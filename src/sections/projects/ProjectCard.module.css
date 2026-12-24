@@ -11,8 +11,8 @@
 
 /* Hover state: gold glow (swap for the red variable if you prefer red) */
 .card:hover {
-  border-color: var(--color-accent-gold);
-  box-shadow: 0 0 40px rgb(237 170 36 / 0.25);
+  border-color: var(--color-accent-2);
+  /* box-shadow: 0 0 40px var(--color-accent-2); */
 }
 
 .media {
@@ -27,7 +27,7 @@
   cursor: zoom-in;
 }
 .media:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: -3px;
 }
 
@@ -51,7 +51,7 @@
   padding: 0.25rem 0.65rem;
   border-radius: var(--radius-sm);
   background: rgb(15 8 31 / 0.8);
-  color: var(--color-cream);
+  color: var(--text-clear);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -66,7 +66,7 @@
 
 .meta {
   margin: 0;
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -77,12 +77,14 @@
   margin: 0;
   font-size: clamp(1.4rem, 3vw, 2rem);
   line-height: 1.1;
+  color: var(--emphasis-text-1);
 }
 
 .description {
   margin: 0;
   line-height: 1.6;
   opacity: 0.85;
+  color: var(--dark-text);
 }
 
 .tags {
@@ -93,6 +95,7 @@
   padding: 0;
   padding-top: 0.5rem;
   list-style: none;
+  color: var(--dark-text);
 }
 
 /* Desktop: fixed height, image takes ~55% (spec: 50-60%) */

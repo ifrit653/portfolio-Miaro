@@ -28,17 +28,17 @@
 }
 
 .footer a {
-  color: var(--color-cream);
+  color: var(--text-clear);
   text-decoration: none;
   opacity: 0.75;
   transition: color 0.2s, opacity 0.2s;
 }
 .footer a:hover {
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
   opacity: 1;
 }
 .footer a:focus-visible {
-  outline: 2px solid var(--color-cream);
+  outline: 2px solid var(--text-clear);
   outline-offset: 3px;
   opacity: 1;
 }

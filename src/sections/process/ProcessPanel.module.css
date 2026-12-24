@@ -102,10 +102,10 @@
   background: rgb(237 170 36 / 0.6);
 }
 .bar[aria-current="step"]::before {
-  background: var(--color-accent-gold);
+  background: var(--color-accent-2);
 }
 .bar:focus-visible {
-  outline: 2px solid var(--color-cream);
+  outline: 2px solid var(--text-clear);
   outline-offset: 2px;
 }
 
@@ -118,7 +118,7 @@
 
 .eyebrow {
   margin: 0;
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -145,7 +145,7 @@
   align-content: start;
   min-height: 8rem;
   padding-left: 1rem;
-  border-left: 3px solid var(--color-accent-gold);
+  border-left: 3px solid var(--color-accent-2);
   animation: rise 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -158,7 +158,7 @@
 }
 .stepLabel {
   margin: 0;
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
   font-size: clamp(1.4rem, 2.5vw, 2rem);
 }
 .stepText {

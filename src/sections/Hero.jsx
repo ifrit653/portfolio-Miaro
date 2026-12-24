@@ -89,7 +89,7 @@ export default function Hero() {
         <div ref={ctaRef} className={styles.cta}>
           <Button
             as="a"
-            variant="gold"
+            variant="red"
             href="#projects"
             onClick={(e) => {
               e.preventDefault();

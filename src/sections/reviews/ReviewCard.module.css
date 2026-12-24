@@ -22,8 +22,8 @@
   width: 3rem;
   height: 3rem;
   border-radius: 50%;
-  background: var(--color-accent-red);
-  color: var(--color-cream);
+  background: var(--color-accent-1);
+  color: var(--text-clear);
   font-family: var(--font-heading);
   font-weight: 800;
 }
@@ -31,10 +31,11 @@
 .name {
   margin: 0;
   font-size: 1rem;
+  color: var(--dark-text);
 }
 .platform {
   margin: 0.1rem 0 0;
-  color: var(--color-accent-gold);
+  color: var(--emphasis-text-1);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -46,16 +47,16 @@
   height: 2rem;
   margin-left: auto;
   border-radius: 50%;
-  color: var(--color-cream);
+  color: var(--text-clear);
   opacity: 0.6;
   transition: opacity 0.2s, color 0.2s;
 }
 .verify:hover {
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
   opacity: 1;
 }
 .verify:focus-visible {
-  outline: 2px solid var(--color-cream);
+  outline: 2px solid var(--text-clear);
   outline-offset: 2px;
   opacity: 1;
 }
@@ -64,9 +65,11 @@
   flex: 1;
   margin: 0;
   line-height: 1.7;
+  color: var(--dark-text);
 }
 .date {
   margin: 0;
   font-size: 0.8rem;
   opacity: 0.6;
+  color: var(--dark-text);
 }

@@ -16,7 +16,7 @@
 .link {
   display: block;
   padding: 0.35rem 0;
-  color: var(--color-cream);
+  color: var(--text-clear);
   font-family: var(--font-heading);
   font-size: clamp(2rem, 9vw, 3rem);
   font-weight: 800;
@@ -24,10 +24,10 @@
   text-decoration: none;
 }
 .link[aria-current="true"] {
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
 }
 .link:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: 4px;
 }
 

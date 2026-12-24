@@ -1,11 +1,6 @@
 .cta {
   padding-block: clamp(4rem, 12vw, 9rem);
-  background: radial-gradient(
-      60% 90% at 50% 110%,
-      rgb(161 17 17 / 0.35),
-      transparent
-    ),
-    var(--bg-alt);
+  background: var(--color-bg-1);
   text-align: center;
 }
 

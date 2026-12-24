@@ -15,7 +15,7 @@
   border: 1px solid rgb(255 249 225 / 0.25);
   border-radius: 999px;
   background: transparent;
-  color: var(--color-cream);
+  color: var(--text-clear);
   font-family: var(--font-body);
   font-size: 0.9rem;
   font-weight: 700;
@@ -23,16 +23,16 @@
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .trigger:hover {
-  border-color: var(--color-accent-gold);
+  border-color: var(--color-accent-2);
 }
 .trigger:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: 2px;
 }
 
 .trigger[data-state="active"] {
-  border-color: var(--color-accent-gold);
-  background: var(--color-accent-gold);
+  border-color: var(--color-accent-2);
+  background: var(--color-accent-2);
   color: var(--color-bg-1);
 }
 
@@ -50,7 +50,7 @@
 }
 
 .panel:focus-visible {
-  outline: 2px solid var(--color-cream);
+  outline: 2px solid var(--text-clear);
   outline-offset: 4px;
 }
 

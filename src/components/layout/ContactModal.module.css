@@ -21,18 +21,18 @@
   padding: 0.85rem 1rem;
   border: 1px solid rgb(255 249 225 / 0.15);
   border-radius: var(--radius-md);
-  color: var(--color-cream);
+  color: var(--text-clear);
   font-weight: 600;
   text-decoration: none;
   transition: border-color 0.2s, color 0.2s, transform 0.2s;
 }
 .tile:hover {
-  border-color: var(--color-accent-gold);
-  color: var(--color-accent-gold);
+  border-color: var(--color-accent-2);
+  color: var(--color-accent-2);
   transform: translateY(-2px);
 }
 .tile:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: 3px;
 }
 
@@ -57,10 +57,10 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.4rem 0.9rem;
-  border: 1px solid var(--color-accent-gold);
+  border: 1px solid var(--color-accent-2);
   border-radius: var(--radius-sm);
   background: transparent;
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
   font-size: 0.85rem;
   font-weight: 700;
   cursor: pointer;
@@ -69,7 +69,7 @@
   background: rgb(237 170 36 / 0.12);
 }
 .copy:focus-visible {
-  outline: 2px solid var(--color-cream);
+  outline: 2px solid var(--text-clear);
   outline-offset: 2px;
 }
 
@@ -77,5 +77,5 @@
   min-height: 1.25rem;
   margin: 0.5rem 0 0;
   font-size: 0.85rem;
-  color: var(--color-accent-gold);
+  color: var(--color-accent-2);
 }

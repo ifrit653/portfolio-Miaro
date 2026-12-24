@@ -10,10 +10,18 @@
 
 /* Spec: backdrop blur + #0F081F at ~90% opacity once scrolled */
 .scrolled {
-  background: var(--navbar-bg);
-  border-bottom-color: rgb(255 249 225 / 0.08);
+  background-color: var(--navbar-bg);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  .logo {
+    color: var(--dark-text);
+  }
+  .link {
+    color: var(--dark-text);
+  }
+  .lang .item {
+    color: var(--dark-text);
+  }
 }
 
 .inner {
@@ -24,7 +32,7 @@
 }
 
 .logo {
-  color: var(--color-cream);
+  color: var(--text-clear);
   font-family: var(--font-heading);
   font-size: 1.4rem;
   font-weight: 800;
@@ -32,7 +40,7 @@
   text-decoration: none;
 }
 .logo:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: 4px;
 }
 
@@ -51,7 +59,7 @@
 .link {
   position: relative;
   padding: 0.4rem 0;
-  color: var(--color-cream);
+  color: var(--text-clear);
   font-size: 0.95rem;
   font-weight: 600;
   text-decoration: none;
@@ -65,7 +73,7 @@
   position: absolute;
   inset: auto 0 -2px 0;
   height: 2px;
-  background: var(--color-accent-gold);
+  background: var(--color-accent-1);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.3s ease;
@@ -73,16 +81,17 @@
 .link:hover,
 .link[aria-current="true"] {
   opacity: 1;
+  color: var(--color-accent-1);
 }
 .link[aria-current="true"] {
-  color: var(--color-accent-gold);
+  color: var(--color-accent-1);
 }
 .link:hover::after,
 .link[aria-current="true"]::after {
   transform: scaleX(1);
 }
 .link:focus-visible {
-  outline: 3px solid var(--color-cream);
+  outline: 3px solid var(--text-clear);
   outline-offset: 4px;
 }
 
